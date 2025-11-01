@@ -146,15 +146,15 @@ export function AgtClock() {
           </CardDescription>
         </CardHeader>
         <CardContent className="flex flex-col items-center gap-8 pt-4">
-          <div className="relative w-[360px] h-[360px] rounded-full border border-white/5 bg-black/20" style={{
+          <div className="relative w-[360px] h-[360px] rounded-full border border-white/5 bg-black" style={{
             background: 'radial-gradient(circle at center, rgba(0,0,0,0.1), transparent 70%), linear-gradient(180deg, rgba(255,255,255,0.02), transparent)'
           }}>
             <canvas ref={canvasRef} width="360" height="360" className="absolute top-0 left-0" />
             <div 
-              className="absolute w-1 h-[170px] left-1/2 top-1/2 rounded-full origin-[50%_85%]" 
+              className="absolute w-1 h-[170px] left-1/2 -top-1/2 rounded-full origin-[50%_100%]"
               style={{
                 background: 'linear-gradient(180deg, #ffd7f7, #ff88e6)',
-                transform: `translateX(-50%) rotate(${angle}deg)`,
+                transform: `translateX(-50%) translateY(180px) rotate(${angle}deg)`,
                 boxShadow: '0 0 10px #ff88e6',
               }}
             />
