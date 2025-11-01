@@ -151,10 +151,10 @@ export function AgtClock() {
           }}>
             <canvas ref={canvasRef} width="360" height="360" className="absolute top-0 left-0" />
             <div 
-              className="absolute w-1 h-[170px] left-1/2 -top-1/2 rounded-full origin-[50%_100%]"
+              className="absolute w-1 h-[170px] left-1/2 top-1/2 rounded-full origin-[50%_100%]"
               style={{
                 background: 'linear-gradient(180deg, #ffd7f7, #ff88e6)',
-                transform: `translateX(-50%) translateY(180px) rotate(${angle}deg)`,
+                transform: `translateX(-50%) translateY(-100%) rotate(${angle}deg)`,
                 boxShadow: '0 0 10px #ff88e6',
               }}
             />
